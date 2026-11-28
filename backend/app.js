@@ -19,6 +19,7 @@ const app = express();
 const port = process.env.PORT || 5000;
 
 const allowedOrigins = [
+  "https://expense-management-frontend-gq1k.onrender.com",
   "https://main.d1sj7cd70hlter.amplifyapp.com",
   "https://expense-tracker-app-three-beryl.vercel.app",
   "http://localhost:3000",
